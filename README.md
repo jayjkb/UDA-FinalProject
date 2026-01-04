@@ -86,8 +86,8 @@ The project uses two external repositories that are already included in the proj
 
 ### Running the Strategies
 
-1. **Prepare Input Images**: Place your grayscale images in the `dataset/` folder with names matching the pattern `Input*.jpeg` (e.g., `Input1.jpeg`, `Input2.jpeg`, etc.)
-2. **Run the Strategies Notebook**: Open and execute `run_strategies.ipynb`:
+1. **Input Images**: Input images are in the `dataset/` folder with names matching the pattern `Input*.jpeg` (e.g., `Input1.jpeg`, `Input2.jpeg`, etc.).
+2. **Run the Strategies Notebook**: Open and execute `run_strategies.ipynb` (before execution you might get prompted to allow the installation of `ipykernel`, which you should accept):
 
    - The notebook will process all input images through all 10 strategies
    - Results are saved in `outputs/strategy{1-10}/` folders
